@@ -1,0 +1,9 @@
+{
+  "name": "omp-turn-locator",
+  "version": "1.0.0",
+  "description": "omp terminal TUI extension: right-side conversation turn locator opened with Alt+T",
+  "type": "module",
+  "omp": {
+    "extensions": ["./index.ts"]
+  }
+}
